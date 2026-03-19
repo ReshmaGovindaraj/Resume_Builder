@@ -1,0 +1,415 @@
+.creative-resume {
+  display: flex;
+  width: 900px;
+  min-height: 1100px;
+  border: 1px solid #ddd;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+
+.creative-sidebar {
+  width: 30%;
+  background: #e8d4ee;
+  padding: 30px 25px;
+  box-sizing: border-box;
+}
+
+.photo-container {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  background: #d1b6db;
+}
+
+.photo-placeholder {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #d1b6db;
+  display: inline-block;
+}
+
+.sidebar-section {
+  margin-bottom: 25px;
+}
+
+.sidebar-section h3 {
+  font-size: 15px;
+  color: var(--accent-color, #3b2e41);
+  margin-bottom: 10px;
+  border-bottom: 3px solid var(--accent-color, #b389c4);
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
+.sidebar-section p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.sidebar-section strong {
+  color: #000;
+}
+
+
+.creative-main {
+  width: 70%;
+  padding: 35px 45px;
+  box-sizing: border-box;
+}
+
+.creative-header {
+  border: 4px solid var(--accent-color, #3b2e41);
+  padding: 25px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.creative-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--accent-color, #3b2e41);
+  margin: 0;
+}
+
+.creative-header h2 {
+  font-size: 16px;
+  color: #444;
+  margin-top: 8px;
+  font-weight: 400;
+}
+
+.main-section {
+  margin-bottom: 35px;
+}
+
+.main-section h3 {
+  font-size: 16px;
+  color: var(--accent-color, #3b2e41);
+  border-bottom: 3px solid var(--accent-color, #b389c4);
+  display: inline-block;
+  padding-bottom: 3px;
+  margin-bottom: 15px;
+}
+
+.employment-item,
+.education-item {
+  margin-bottom: 18px;
+}
+
+.employment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.employment-position {
+  font-weight: 600;
+  color: #000;
+}
+
+.employment-year {
+  font-size: 13px;
+  color: #555;
+}
+
+.employment-company {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent-color, #3b2e41);
+}
+
+.employment-desc {
+  font-size: 13px;
+  color: #444;
+  margin-top: 4px;
+}
+
+.edu-degree {
+  font-weight: 600;
+  color: #000;
+}
+
+.edu-institution {
+  font-size: 14px;
+  color: var(--accent-color, #3b2e41);
+}
+
+.edu-year {
+  font-size: 13px;
+  color: #555;
+}
+
+.skills-list {
+  margin-top: 10px;
+}
+
+.skill-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  justify-content: space-between;
+}
+
+.skill-bar span {
+  flex: 0 0 120px;
+  font-size: 13px;
+  color: #333;
+}
+
+.bar {
+  flex: 1;
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  margin-left: 10px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: var(--accent-color, #3b2e41);
+  border-radius: 4px;
+}
+
+.sidebar-section about{
+  color: #333;
+}
+
+/* ProfessionalTemplate.css
+   Two-column, printed/A4-friendly layout
+   Soft pastel pink accent used throughout (P1)
+*/
+
+
+/*
+:root {
+  --accent-pink: #e8c8d8; 
+  --accent-color: var(--accent-pink);
+  --page-width: 900px;
+  --page-height: 1123px;
+}
+
+
+.resume-pages { display: block; }
+
+
+.pro-resume {
+  display: flex;
+  width: var(--page-width);
+  min-height: var(--page-height);
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 0 8px rgba(0,0,0,0.06);
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+
+.pro-sidebar {
+  width: 32%;
+  background: var(--accent-color);
+  color: #222;
+  padding: 36px 22px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+
+.sidebar-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.photo-placeholder {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+  color: #2b2b2b;
+}
+
+.job-title {
+  font-size: 13px;
+  color: #333;
+}
+
+
+.sidebar-section {
+  background: transparent;
+  padding: 0;
+  margin: 0;
+}
+
+.sec-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(0,0,0,0.7);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.contact-line,
+.side-list li {
+  font-size: 12px;
+  color: #222;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+
+.side-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+
+.side-list li::before {
+  content: "•";
+  display: inline-block;
+  width: 14px;
+  margin-left: -6px;
+  color: rgba(0,0,0,0.55);
+}
+
+
+.pro-main {
+  width: 68%;
+  padding: 40px 36px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+
+.block-title {
+  font-size: 14px;
+  color: #333;
+  margin: 2px 0 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  position: relative;
+}
+
+
+.block-title::before {
+  content: "";
+  width: 6px;
+  height: 18px;
+  background: var(--accent-color);
+  display: inline-block;
+  margin-right: 8px;
+  vertical-align: middle;
+  border-radius: 2px;
+}
+
+
+.block-content { font-size: 13px; color: #333; line-height: 1.35; }
+
+
+.exp-item, .intern-item, .proj-item, .edu-item {
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+  border-left: 3px solid rgba(0,0,0,0.03);
+  padding-left: 10px;
+}
+
+.exp-head, .intern-head, .edu-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.exp-role, .intern-role, .edu-degree, .proj-title {
+  font-weight: 600;
+  color: #222;
+  font-size: 13px;
+}
+
+.exp-duration, .intern-duration, .edu-year {
+  font-size: 12px;
+  color: #666;
+  white-space: nowrap;
+}
+
+.exp-company, .intern-company, .edu-institution, .proj-desc, .exp-details, .intern-details, .edu-details {
+  font-size: 12px;
+  color: #444;
+  margin-top: 3px;
+  line-height: 1.4;
+}
+
+
+.section-list {
+  list-style: disc;
+  padding-left: 18px;
+  margin-top: 4px;
+}
+
+.section-list li {
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: #333;
+}
+
+
+.pro-desc { font-size: 13px; color: #444; line-height: 1.36; margin: 0 0 8px 0; }
+
+
+.measure-page { width: var(--page-width); height: var(--page-height); display: flex; }
+.page-measure { width: 100%; display: flex; }
+.measure-main { width: 68%; padding-left: 20px; box-sizing: border-box; }
+.measure-section { margin-bottom: 12px; }
+
+
+@media print {
+  .resume-pages { }
+  .pro-resume { width: auto; min-height: auto; border: none; box-shadow: none; page-break-after: always; }
+  :root { --page-width: auto; --page-height: auto; }
+}
+
+
+@media (max-width: 980px) {
+  .pro-resume { flex-direction: column; width: 100%; min-height: auto; }
+  .pro-sidebar { width: 100%; }
+  .pro-main { width: 100%; padding: 22px; }
+}
+  */

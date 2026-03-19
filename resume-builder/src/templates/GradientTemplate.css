@@ -1,0 +1,248 @@
+.grad-container {
+  width: 900px;
+  height: 1250px;
+  display: flex;
+  background: #ffffff;
+  font-family: "Helvetica", sans-serif;
+  color: #222;
+  line-height: 1.3;
+}
+
+.grad-left-panel {
+  width: 32%;
+  background: linear-gradient(
+    180deg,
+    var(--accent-color, #0c3f66),
+    var(--accent-color, #0e7b7f)
+  );
+  color: #fff;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.grad-profile-img-wrapper {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.grad-profile-img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+}
+.grad-left-title {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+.grad-contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  font-size: 14px;
+}
+
+.grad-contact-list li {
+  margin-bottom: 8px;
+}
+.grad-skill-item {
+  margin-bottom: 12px;
+}
+.grad-skill-bar {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  margin-top: 4px;
+}
+.grad-skill-level {
+  height: 6px;
+  background: #fff;
+  border-radius: 4px;
+}
+.grad-ref-item {
+  margin-bottom: 20px;
+}
+.grad-ref-name {
+  font-weight: bold;
+  font-size: 15px;
+}
+.grad-ref-role {
+  font-size: 13px;
+  opacity: 0.8;
+}
+.grad-ref-contact {
+  font-size: 13px;
+}
+.grad-right-panel {
+  width: 68%;
+  padding: 40px 45px;
+  box-sizing: border-box;
+}
+.grad-name {
+  margin: 0;
+  font-size: 38px;
+  font-weight: bold;
+}
+.grad-job {
+  margin: 5px 0 10px;
+  font-size: 18px;
+  color: #444;
+}
+.grad-summary {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
+.grad-right-section {
+  margin-bottom: 30px;
+}
+.grad-right-title {
+  font-size: 18px;
+  font-weight: bold;
+  border-bottom: 2px solid var(--accent-color, #0c3f66);
+  padding-bottom: 4px;
+  margin-bottom: 15px;
+}
+.grad-exp-item {
+  margin-bottom: 20px;
+}
+.grad-exp-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.grad-exp-role {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+}
+.grad-exp-year {
+  font-size: 14px;
+  color: #444;
+}
+.grad-exp-company {
+  margin: 4px 0;
+  color: #666;
+}
+.grad-exp-desc {
+  padding-left: 20px;
+}
+.grad-exp-desc li {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+.grad-award-item h3 {
+  font-size: 16px;
+  margin: 0;
+  font-weight: bold;
+}
+.grad-award-item p {
+  font-size: 14px;
+  color: #555;
+}
+
+.grad-right-section,
+.grad-left-section,
+.grad-exp-item,
+.grad-section {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+
+.grad-right-section {
+  page-break-before: auto;
+  break-before: auto;
+}
+
+
+.grad-header {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.a4-resume-page {
+  page-break-after: always;
+  break-after: page;
+  overflow: visible !important;
+}
+ 
+/*=======================*/
+
+/* ================= SECTION SPACING & TITLES ================= */
+
+/* LEFT PANEL section titles (Technical Skills, Languages, etc.) */
+.grad-section h3 {
+  font-size: 15px;
+  font-weight: 700;            /* bold */
+  margin-top: 22px;            /* space ABOVE section */
+  margin-bottom: 5px;         /* space below title */
+  letter-spacing: 0.5px;
+}
+
+/* RIGHT PANEL section titles (Education, Experience, Projects, etc.) */
+.grad-right-panel h2 {
+  font-size: 18px;
+  font-weight: 700;            /* bold */
+  margin-top: 26px;            /* space ABOVE section */
+  margin-bottom: 6px;
+  
+  padding-bottom: 4px;
+}
+
+/* Reduce crowding between list items */
+.grad-section ul li {
+  margin-bottom: 8px;
+}
+
+/* Add breathing room between stacked content blocks */
+.grad-right-panel section > div {
+  margin-bottom: 14px;
+}
+
+/* Contact field spacing */
+.grad-left-panel section p {
+  margin-bottom: 8px;
+}
+
+/* About Me paragraph spacing */
+.grad-right-panel section p {
+  margin-top: 8px;
+  line-height: 1.45;
+}
+
+/* Ensure Add buttons don’t stick to content */
+.grad-right-panel button,
+.grad-left-panel button {
+  margin-top: 10px;
+}
+
+/*===============================*/
+
+.grad-left-panel p,
+.grad-left-panel li {
+  line-height: 1.3;
+  margin-bottom: 6px;   /* was 8px */
+}
+.grad-right-panel p,
+.grad-right-panel li,
+.grad-right-panel div {
+  line-height: 1.35;
+}
+.grad-exp-item,
+.grad-right-panel section > div {
+  margin-bottom: 10px;   /* was 14px */
+}
+
+.grad-section ul li {
+  margin-bottom: 5px;   /* was 8px */
+}
+
+.grad-right-panel section p {
+  margin-top: 4px;
+  margin-bottom: 6px;
+  line-height: 1.35;
+}
+

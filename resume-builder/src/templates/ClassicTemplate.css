@@ -1,0 +1,248 @@
+/* ======== General Page Styling ======== */
+/*.create-resume-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  background: #f7f7f7;
+  min-height: 100vh;
+}
+
+.create-resume-card {
+  background: #fff;
+  padding: 30px 40px;
+  width: 100%;
+  max-width: 800px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.section h3 {
+  color: #005b8f;
+  border-bottom: 2px solid #005b8f20;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #0077cc;
+  outline: none;
+}
+
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0077cc;
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+.add-more-btn,
+.remove-btn {
+  background-color: #f1f1f1;
+  color: #333;
+  font-weight: 500;
+}
+
+.add-more-btn:hover {
+  background-color: #e1e1e1;
+}
+
+.remove-btn:hover {
+  background-color: #ffdddd;
+  color: #b30000;
+}
+
+.success-message {
+  color: #008f4c;
+  font-weight: 500;
+  text-align: center;
+}
+
+.error-message {
+  color: #d00000;
+  text-align: center;
+}
+
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+
+.popup-content {
+  background: #ffffff;
+  width: 850px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 16px;
+  padding: 40px 60px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.optimized-text {
+  background: #fff;
+  padding: 30px 40px;
+  font-size: 16px;
+  color: #333;
+  white-space: pre-wrap;
+  line-height: 1.6;
+  border-radius: 8px;
+  border-left: 6px solid #0077cc;
+}
+
+
+.popup-content h3 {
+  text-align: center;
+  color: #005b8f;
+  margin-bottom: 20px;
+  font-size: 26px;
+  letter-spacing: 0.3px;
+}
+
+
+.popup-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.close-btn {
+  background-color: #0077cc;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background-color: #005fa3;
+}
+
+
+.popup-content::-webkit-scrollbar {
+  width: 8px;
+}
+.popup-content::-webkit-scrollbar-thumb {
+  background: #bbb;
+  border-radius: 8px;
+}
+*/
+
+.resume-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  font-family: "Calibri", Arial, sans-serif;
+  color: #111;
+}
+
+.resume-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.resume-name {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.contact-info {
+  font-size: 14px;
+  color: #444;
+}
+
+.resume-section {
+  margin-bottom: 22px;
+}
+
+.resume-section h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #aaa;
+  padding-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-left: 0;
+}
+
+.skills-grid li {
+  list-style: none;
+  background: #f1f1f1;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.item-block {
+  margin-bottom: 10px;
+}

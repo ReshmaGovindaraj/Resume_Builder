@@ -1,0 +1,158 @@
+/* Signup.css */
+
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f2f5;
+}
+
+.signup-card {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+}
+
+.signup-card h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #333;
+}
+
+.signup-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-card input {
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.signup-card button {
+  padding: 12px;
+  background-color: #4a90e2;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.signup-card button:hover {
+  background-color: #357ab8;
+}
+
+.error-message {
+  color: red;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.login-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-link span {
+  color: #4a90e2;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.login-link span:hover {
+  color: #357ab8;
+}
+
+.auth-page-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(to bottom right, #4a148c, #6a1b9a, #283593);
+}
+
+/* HEADER */
+.auth-header {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 16px 32px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.auth-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-bg {
+  background: white;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.logo-icon {
+  width: 28px;
+  height: 28px;
+  color: #6a1b9a;
+}
+
+.auth-logo h1 {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+.auth-footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 20px;
+  background: rgba(255,255,255,0.08);
+  border-top: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+}
+
+.auth-footer .icons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.auth-footer .icon {
+  width: 22px;
+  height: 22px;
+  color: white;
+  transition: 0.2s;
+}
+
+.auth-footer .icon:hover {
+  color: #d1a4ff;
+}
+
+.auth-footer p {
+  color: #e5d5ff;
+  font-size: 14px;
+}
+.back-button {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  font-weight: 500;
+}
+
+.back-button:hover {
+  opacity: 0.7;
+}

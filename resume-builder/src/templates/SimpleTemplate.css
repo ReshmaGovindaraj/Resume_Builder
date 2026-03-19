@@ -1,0 +1,187 @@
+/* MAIN WRAPPER */
+.pro-template {
+  width: 900px;
+  padding: 40px 50px;
+  background: #fff;
+  font-family: "Helvetica", "Arial", sans-serif;
+  color: #1a1a1a;
+  box-sizing: border-box;
+  page-break-after: auto;
+}
+
+/* HEADER */
+.pro-header {
+  text-align: center;
+  margin-bottom: 10px;
+  page-break-inside: avoid;
+}
+
+.pro-name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.pro-objective {
+  font-size: 1rem;
+  font-style: italic;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.pro-contact-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+  color: var(--accent-color);
+}
+
+/* SECTION */
+.pro-section {
+  margin-top: 35px;
+  page-break-inside: avoid;
+}
+
+.pro-section-title {
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #000;
+  padding-bottom: 3px;
+}
+
+/* LISTS */
+.pro-list {
+  padding-left: 18px;
+  font-size: 14px;
+  color: #333;
+  margin: 0;
+}
+
+.pro-list li {
+  margin-bottom: 6px;
+}
+
+/* EDUCATION */
+.pro-edu-item,
+.pro-exp-item,
+.pro-proj-item {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 18px;
+  page-break-inside: avoid;
+}
+
+.pro-edu-year,
+.pro-exp-left {
+  width: 150px;
+}
+
+.pro-edu-degree,
+.pro-exp-role {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.pro-edu-school,
+.pro-exp-company {
+  font-size: 14px;
+  color: #444;
+}
+
+.pro-edu-details,
+.pro-exp-desc {
+  font-size: 14px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.pro-exp-location {
+  font-size: 14px;
+  color: #555;
+}
+
+/* SKILLS */
+.pro-skills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pro-skill-chip {
+  padding: 5px 12px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  font-size: 14px;
+  background: #f6f6f6;
+}
+
+/* PRINT STYLING */
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+  }
+
+  .pro-template {
+    width: auto;
+    max-width: 100%;
+    padding: 20mm;
+  }
+
+  .pro-section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+
+  .pro-header {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+/* A4 exact size in pixels at 96 DPI */
+#resume-content {
+  width: 794px;
+  min-height: 1123px;
+  max-height: 1123px;
+
+  padding: 20px 40px; /* reduces huge empty margins */
+  box-sizing: border-box;
+
+  background: white;
+  overflow: hidden; /* prevents overflow cutting problem */
+}
+.section-title {
+  margin: 14px 0 6px 0; /* much tighter */
+}
+
+.section {
+  margin-bottom: 10px;
+}
+
+.section p, 
+.section li {
+  margin: 2px 0;
+  line-height: 1.2;
+}
+
+.exp-item,
+.edu-item,
+.intern-item,
+.project-item {
+  margin-bottom: 6px;
+}
+
+.exp-item strong,
+.edu-item strong,
+.intern-item strong {
+  display: inline-block;
+  margin-bottom: 2px;
+}
+

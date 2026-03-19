@@ -1,0 +1,539 @@
+/*.create-resume-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #3a0ca3, #7209b7, #4361ee);
+  font-family: "Poppins", sans-serif;
+}
+
+.create-resume-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 2.5rem 3rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 850px;
+  color: #fff;
+}
+
+.create-resume-card h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #ffffff;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #f3e8ff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 0.3rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #d8b4fe;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  border: none;
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  font-size: 1rem;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #d8b4fe;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.4);
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+
+.job-description-section textarea {
+  background: rgba(255, 255, 255, 0.95);
+  color: #000;
+}
+
+
+.create-resume-card button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  border: none;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ec4899, #8b5cf6);
+  transition: 0.3s ease;
+  margin-top: 1rem;
+}
+
+.create-resume-card button:hover {
+  background: linear-gradient(90deg, #db2777, #7c3aed);
+  transform: translateY(-2px);
+}
+
+.add-more-btn {
+  background-color: #10b981;
+  color: white;
+}
+
+.add-more-btn:hover {
+  background-color: #059669;
+}
+
+.error-message {
+  color: #f87171;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.success-message {
+  color: #34d399;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .create-resume-card {
+    padding: 2rem;
+  }
+
+  .create-resume-card button {
+    width: 100%;
+  }
+}
+
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(20, 0, 50, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.popup-content {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.optimized-text {
+  background: #f3f3ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+  color: #333;
+  font-style: italic;
+}
+
+.popup-buttons {
+  display: flex;
+  justify-content: space-around;
+}
+
+.use-btn {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.close-btn {
+  background: #ccc;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.optimize-btn {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background-color: #7a4fff;
+  color: white;
+  cursor: pointer;
+}
+
+.optimize-btn:hover {
+  background-color: #5c36e0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(30, 0, 70, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  backdrop-filter: blur(6px);
+}
+
+
+.popup-content {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+  padding: 25px;
+  width: 80%;
+  max-width: 700px;
+  max-height: 80vh;
+  overflow-y: auto;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  animation: popupFadeIn 0.3s ease;
+}
+
+.popup-content::-webkit-scrollbar {
+  width: 8px;
+}
+.popup-content::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+
+.popup-content h3 {
+  text-align: center;
+  color: #ffccff;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.optimized-text {
+  white-space: pre-wrap;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #f4f4f4;
+  overflow-y: auto;
+  max-height: 60vh;
+}
+
+
+.popup-buttons {
+  text-align: center;
+  margin-top: 15px;
+}
+.close-btn {
+  background: #ff6be1;
+  border: none;
+  padding: 10px 25px;
+  color: white;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.close-btn:hover {
+  background: #ff3bc0;
+}
+
+
+@keyframes popupFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+*/
+/* MAIN CONTAINER */
+.create-resume-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: #ffffff; /* White background */
+  font-family: "Poppins", sans-serif;
+}
+
+/* CARD */
+.create-resume-card {
+  background: rgba(255, 255, 255, 1);
+  backdrop-filter: none;
+  padding: 2.5rem 3rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 850px;
+  color: #000; /* Black text */
+}
+
+/* Title */
+.create-resume-card h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #000; /* Black */
+}
+
+/* SECTION HEADINGS */
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #000; /* Black */
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.3rem;
+}
+
+/* FORM GROUP */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #000; /* Black */
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid #ccc; 
+  background: #fff; /* White */
+  color: #000; /* Black */
+  font-size: 1rem;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #555; /* Dark placeholder */
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #999;
+}
+
+/* TEXTAREA */
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.job-description-section textarea {
+  width: 100% !important;
+  background: #fff !important;
+  color: #000 !important;
+  border: 1px solid #ccc;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  font-size: 1rem;
+  min-height: 120px;
+}
+
+/* JOB DESCRIPTION TEXT AREA */
+.job-description-section textarea {
+  background: #fff !important;
+  color: #000 !important;
+  
+}
+
+/* BUTTONS */
+.create-resume-card button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(90deg, #ec4899, #8b5cf6);
+  transition: 0.3s ease;
+  margin-top: 1rem;
+}
+
+.create-resume-card button:hover {
+  background: linear-gradient(90deg, #db2777, #7c3aed);
+  transform: translateY(-2px);
+}
+
+/* ADD MORE BUTTON */
+.add-more-btn {
+  background-color: #10b981;
+  color: white;
+}
+.add-more-btn:hover {
+  background-color: #059669;
+}
+
+/* ERROR / SUCCESS MESSAGES */
+.error-message {
+  color: red;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.success-message {
+  color: green;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+  .create-resume-card {
+    padding: 2rem;
+  }
+  .create-resume-card button {
+    width: 100%;
+  }
+}
+
+/* -------------------- POPUP STYLING -------------------- */
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  backdrop-filter: blur(4px);
+}
+
+/* Popup Box */
+.popup-content {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 25px;
+  width: 80%;
+  max-width: 700px;
+  max-height: 80vh;
+  overflow-y: auto;
+  color: #000; /* Black text */
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  animation: popupFadeIn 0.3s ease;
+  border: 1px solid #ddd;
+}
+
+/* Optimized text preview */
+.optimized-text {
+  white-space: pre-wrap;
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #000;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+/* Buttons inside popup */
+.popup-buttons {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.close-btn {
+  background: #555;
+  border: none;
+  padding: 10px 25px;
+  color: white;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close-btn:hover {
+  background: #333;
+}
+
+/* Popup Animation */
+@keyframes popupFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
